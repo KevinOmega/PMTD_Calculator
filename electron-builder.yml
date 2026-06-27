@@ -1,0 +1,20 @@
+appId: com.pmtd.linea-del-tiempo
+productName: PMTD Línea del Tiempo
+directories:
+  output: dist-electron
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+win:
+  target: nsis
+  icon: public/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  installerLanguages:
+    - es
+linux:
+  target: AppImage
+mac:
+  target: dmg
